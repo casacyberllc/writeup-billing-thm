@@ -7,4 +7,15 @@
 
 2. Let's start by inspecting the source code to see if we find anything interesting or hidden.
 
-3. 
+3. I saw a hidden button to create an account. I played around with things to show it, and clicked. I see the urls are formatted in the following way:
+
+   `http://ipaddress/mbilling/#signup`
+
+The page is blank, let's put this to the side and check nmap to see if we can find any additional info. 
+
+<img width="808" height="236" alt="image" src="https://github.com/user-attachments/assets/4e7057de-2736-48a6-9fc0-1f4b7da1f883" />
+
+Ok we did an nmap scan using `sudo nmap -sS -sV ip address` and we found three open services and their versions. we have an SSH port open, an HTTP port open and a mysql port open using mariadb. 
+
+Brute forcing is out of the question with this but I think we might be able to bypass the authentication using sql injection? Let's try that. 
+
